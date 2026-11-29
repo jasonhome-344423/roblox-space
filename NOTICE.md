@@ -1,5 +1,8 @@
 # Third-Party Notices / 第三方组件声明
 
+本仓库中的自有代码遵循根目录 [LICENSE](LICENSE)（MIT）。随发布包分发的第三方运行库与组件**不在** MIT
+覆盖范围内，各自遵循下列许可。The project's own source is MIT-licensed; bundled third-party runtimes are not.
+
 Roblox Space 以**独立进程**方式启动未修改的官方 Moonlight 便携客户端，并在安装目录中随附 Qt 等运行库。
 各组件保留原作者归属与许可；本文件是中英文摘要，**不代替**许可证原文。
 
