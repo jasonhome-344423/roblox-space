@@ -1,0 +1,24 @@
+# Build output
+build/
+dist/
+out/
+rebuilt/
+*.obj
+*.pdb
+*.ilk
+*.lib
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Packaged third-party runtime (not tracked — shipped via Releases)
+app/
+runtime/Moonlight/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
